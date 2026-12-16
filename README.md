@@ -37,13 +37,13 @@ You don't need Python to use either.
 
 ## Running from source
 
-For developers who'd rather run the Python code, with Python 3.12:
+For developers who'd rather run the Python code, with Python 3.14:
 
 1. Download or clone this repository into a folder.
 2. Open a command prompt in that folder and create a virtual environment called .win:
 
 	```
-	py -3.12 -m venv .win
+	py -3.14 -m venv .win
 	```
 
 3. Install the packages:
